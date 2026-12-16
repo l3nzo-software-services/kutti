@@ -16,6 +16,9 @@
     <a href="https://github.com/l3nzo-software-services/kutti/releases/latest">
       <img src="https://img.shields.io/badge/%F0%9F%9A%80_Download_v1.0.0-EXE_%2B_MSIX-0F766E?style=for-the-badge&logo=windows&logoColor=white" alt="Download Latest Release" />
     </a>
+    <a href="https://apps.microsoft.com/detail/9N86S3J441SR">
+      <img src="https://img.shields.io/badge/%F0%9F%9B%8D%EF%B8%8F_Microsoft_Store-Kutti_v1.0.0-2563EB?style=for-the-badge&logo=microsoft&logoColor=white" alt="Microsoft Store" />
+    </a>
     <a href="https://l3nzo.web.app/kutti">
       <img src="https://img.shields.io/badge/%F0%9F%8C%90_Official_Website-l3nzo.web.app%2Fkutti-E85D3F?style=for-the-badge&logo=googlechrome&logoColor=white" alt="L3NZO Official Website" />
     </a>
