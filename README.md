@@ -92,6 +92,7 @@ While peacefully resting or during bedtime hours, companions occasionally drift 
 1. Download **`Kutti_1.0.0_x64.exe`** (standalone portable desktop app) or **`Kutti_1.0.0_x64.msix`** from [**Latest Releases**](https://github.com/l3nzo-software-services/kutti/releases/latest) — or visit [**l3nzo.web.app/kutti**](https://l3nzo.web.app/kutti).
 2. Double-click **`Kutti_1.0.0_x64.exe`** to launch directly into your taskbar (if Windows SmartScreen prompts on standalone EXE builds, click **More info** ➔ **Run anyway**).
 3. Double-click Kutti for **Quick Desk**, or Right-click for **Kutti Studio (Settings)**.
+4. Optional integrity check: compare downloaded files against `Kutti_1.0.0_x64.sha256.txt` in the release assets using `Get-FileHash` (see [SECURITY.md](SECURITY.md)).
 
 ---
 
